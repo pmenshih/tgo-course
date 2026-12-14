@@ -10,3 +10,4 @@ accelerate
 datasets
 peft
 pytest
+psutil
